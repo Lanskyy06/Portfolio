@@ -1,0 +1,6 @@
+- [x] Fix component name in src/Components/Navbar.jsx to start with uppercase
+- [x] Add cleanup for setTimeout in src/Components/PreLoader.jsx
+- [x] Change lang attribute in index.html to "id"
+- [x] Add basic name and description for the first project in src/data.js
+- [x] Move AOS.init() to a useEffect in src/main.jsx
+- [ ] Run ESLint to verify fixes
